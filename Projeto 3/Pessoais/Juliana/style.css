@@ -1,0 +1,122 @@
+* {
+    margin: 0;
+    padding: 0  ;
+}
+
+#geral{
+    width: 80vw;
+    height: 80vh;
+    border: solid 2px black;
+    border-radius: 10px;
+    display: flex;
+    overflow: hidden;
+    margin: 0;
+    box-shadow: 2px 2px 10px;
+}
+
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    flex-direction: column;
+}
+
+#lateral{
+    background-color:  rgb(182, 211, 182);
+    width: 25%;
+    justify-content: space-between;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+#nome{
+    font-size: 20px;
+}
+
+#perfil{
+    border-radius: 100%;
+    width: 200px;
+    height: 200px;
+}
+
+#competencias{
+    font-size: 30px;
+}
+
+#antes_e_depois{
+    font-size: 20px;
+}
+.enfeit{
+    display: flex;
+    justify-content: space-between;
+}
+
+.barrinha{
+    width: 100%;
+}
+
+#baixo{
+    margin: 10px;
+}
+
+#direita{
+display: flex;
+flex-direction: column;
+align-items: center;
+width: 75%;
+
+}
+
+#cima{
+    display: flex;
+    margin: 10px;
+    flex-direction: column;
+    align-items: center;
+}       
+
+#plano{
+    margin: 10px;
+}
+
+#detalhes{
+    overflow: hidden;
+    margin: 5px;
+    border: solid 2px black;
+    border-radius: 8px;
+    width: 70%;
+  
+}
+
+#summary{
+    background-color: rgb(182, 211, 182);
+    padding: 10px;   
+}
+
+#meta{
+    margin: 10px;
+}
+
+progress {
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  appearance: none;
+  border: none;
+  background-color: #e0e0e0; /* COR DO FUNDO (Firefox) */
+}
+
+/* 2. Cor do FUNDO para Chrome, Edge e Safari */
+progress::-webkit-progress-bar {
+  background-color: #e0e0e0; /* COR DO FUNDO */
+}
+
+/* 3. Cor do PREENCHIMENTO para Chrome, Edge e Safari */
+progress::-webkit-progress-value {
+  background-color: #124f44; /* COR DA BARRA */
+}
+
+/* 4. Cor do PREENCHIMENTO para Firefox */
+progress::-moz-progress-bar {
+  background-color: #7ed4e3; /* COR DA BARRA */
+}
